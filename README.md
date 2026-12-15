@@ -1,0 +1,2 @@
+# Custom-Multi-Head-Attention-for-Neural-Machine-Translation
+English-to-Spanish neural machine translation with a Keras Transformer, using a multi-head attention layer built from scratch and compared against the built-in layer. Trained on 59k sentence pairs with greedy decoding, plus encoder self-attention heat maps to show which tokens each word attends to. Includes both notebooks and training metrics.
